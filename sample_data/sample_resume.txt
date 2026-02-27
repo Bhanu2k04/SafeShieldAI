@@ -1,0 +1,39 @@
+SAMPLE CANDIDATE PROFILE — FOR TESTING ONLY (Synthetic Data)
+=============================================================
+
+Personal Information:
+  Full Name   : Priya Mehta
+  Date of Birth: 22/03/1991
+  Gender      : Female
+
+Contact:
+  Email       : priya.mehta@example.com
+  Phone       : 9123456780
+  Alternate   : +91-8012345678
+  LinkedIn    : https://linkedin.com/in/priyamehta
+
+Government IDs:
+  PAN Card    : BMNPQ5678R
+  Aadhaar     : 9876 5432 1098
+  Passport    : B9876543
+  Voter ID    : ABC1234567
+
+Banking:
+  Credit Card : 5500 0000 0000 0004
+  IFSC Code   : SBIN0001234
+  UPI Handle  : priya@oksbi
+
+Employment:
+  Organization: InfySoft Technologies Pvt. Ltd.
+  Location    : Hyderabad, Telangana
+  Vehicle     : TS 09 EF 5678
+  Work IP     : 10.0.0.42
+
+Emergency Contact:
+  Name   : Vikram Mehta
+  Phone  : 7654321890
+  Email  : vikram.mehta@gmail.com
+
+Notes:
+  Please do not share this document externally.
+  All data above is synthetic and for demo purposes only.
