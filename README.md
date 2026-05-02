@@ -158,7 +158,7 @@ AI-PII-Redactor/
 
 ---
 
-## 🎤 Hackathon Demo Flow
+## 🎤  Demo Flow
 
 1. Open app at `localhost:8501`
 2. Click **"Load Sample Text"** in sidebar
